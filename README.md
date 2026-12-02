@@ -1,21 +1,24 @@
-# Mohammad Munawwar Malook
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0a0e14,50:004d40,100:00E599&amp;height=220&amp;section=header&amp;text=Mohammad%20Munawwar%20Malook&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38" alt="Mohammad Munawwar Malook" width="100%" />
+  <strong>Applied AI engineer · New Delhi, India</strong>
+  <br />
+  <a href="https://www.linkedin.com/in/md-munawwar-malook-6a310a434/">LinkedIn</a> · <a href="#a-claim-comes-in">Start with the claims auditor</a>
+</div>
 
-Applied AI engineer in New Delhi, India. I build Python applications that turn documents, conversations, and business rules into workflows people can use and verify. My work spans LLM applications, retrieval-augmented generation (RAG), clinical NLP, and document intelligence.
+## A claim comes in
 
-At **UNCIA**, I build Pulse workflows for project handoffs, document review, and meeting minutes. I use FastAPI, PostgreSQL, and React to turn documents and transcripts into structured drafts with source references for human review. Previously, I built clinical NLP and conversation retrieval at **Jan Elaaj** and low-code LLM orchestration at **qapp.ai**. I hold a B.S. in Data Science and Applications from **IIT Madras**.
+The claim has a set of codes. The policy has pages of rules. Somewhere between the two, someone has to decide what the policy actually covers.
 
-## Selected projects
+In my [healthcare claims auditor](https://github.com/Rana-Tigrina/AI-healthcare-claims-auditor), five agents split up that work. They read the policy, extract the claim details, check coverage, and draft an appeal when needed. The part I care most about is the handoff. When the evidence is weak, the system routes the case to a person who can review it. I built the public prototype with Medicare data.
 
-| Project | What I built |
-| --- | --- |
-| [Healthcare Claims Audit](https://github.com/Rana-Tigrina/AI-healthcare-claims-auditor) | A multi-agent workflow that checks claims against policy documents, drafts appeals, and routes low-confidence cases to human review. The public prototype uses CMS Medicare data. |
-| [Clinical Therapy Notes Automation](https://github.com/Rana-Tigrina/AI-Therpy-Notes-Maker) | A WhisperX pipeline that transcribes audio and drafts structured SOAP notes for review, with cloud and local model options. |
-| [Multimodal Document Q&A](https://github.com/Rana-Tigrina/Multimodal-QnA-Rag) | Hybrid retrieval for PDFs, scans, tables, images, and web pages, with local OCR and a choice of local or cloud model inference. |
-| [Ling 3.0 Tiny Local](https://github.com/Rana-Tigrina/Ling-3.0-tiny-local) | A Python web app and CLI for local model chat, document Q&A, and repeatable inference benchmarks on consumer hardware. |
+## The same problem kept showing up
 
-## Research
+At **Jan Elaaj**, I worked on clinical NLP and retrieval for multi-turn mental-health intake. In a separate [therapy notes project](https://github.com/Rana-Tigrina/AI-Therpy-Notes-Maker), I used WhisperX to go from audio to a draft SOAP note a clinician can review. At **UNCIA**, I build **Pulse**, where contracts and meeting transcripts become drafts with source references. The inputs change. The question stays with me: *Can the person reading this check where it came from?*
 
-- [The Impact of AI Educational Tools on Cognitive Processes: A Systematic Review](https://doi.org/10.1109/IC-SIT69723.2026.11735829) — IEEE IC-SIT 2026, Best Paper Award in the Data Analytics and Big Data Architectures track.
-- [Beyond Words: Multimodal Approach to Teletherapy Using Eye Gaze and Facial Expressions](https://doi.org/10.1201/9781003731689-3) — CRC Press book chapter, 2025.
+That question also led me into research. At **IIT Madras**, I studied Data Science and Applications. I co-authored a [CRC Press chapter on reading nonverbal cues in teletherapy](https://doi.org/10.1201/9781003731689-3) and an [IEEE systematic review on AI tools and cognition](https://doi.org/10.1109/IC-SIT69723.2026.11735829) that earned a Best Paper Award at IC-SIT 2026.
 
-Open to applied AI, clinical NLP, and forward-deployed engineering roles that hire remotely in India or offer hybrid work here. [LinkedIn](https://www.linkedin.com/in/md-munawwar-malook-6a310a434/)
+## What happens when the input gets messy?
+
+I built [Multimodal Document Q&A](https://github.com/Rana-Tigrina/Multimodal-QnA-Rag) to work with scanned pages, tables, images, and ordinary PDFs. It uses local OCR and can switch between local and cloud inference. In [Ling 3.0 Tiny Local](https://github.com/Rana-Tigrina/Ling-3.0-tiny-local), I brought the same problem to consumer hardware and added repeatable benchmarks to see what would run well locally.
+
+I’m looking for an applied AI team where I can take a workflow from a first user demo through release. I’m open to remote work from India and hybrid roles here. [Say hello on LinkedIn](https://www.linkedin.com/in/md-munawwar-malook-6a310a434/).
